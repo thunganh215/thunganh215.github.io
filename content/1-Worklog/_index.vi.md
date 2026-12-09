@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 # Nhật ký công việc thực tập
 
-Phần này gồm 11 tuần nhật ký công việc trong báo cáo thực tập dự án **Nhận diện bệnh lá cà chua trên AWS (Tomato Leaf Disease Detection on AWS)**. Các tuần ghi nhận quá trình chuẩn bị dữ liệu, huấn luyện mô hình, xây dựng hạ tầng AWS, triển khai, giám sát và bảo mật truy cập công khai. Đề xuất dự án 12 tuần vẫn là kế hoạch, không đồng nghĩa với việc có đủ 12 tuần nhật ký tại đây.
+Phần này gồm 13 tuần nhật ký công việc của dự án thực tập **Nhận diện bệnh lá cà chua trên AWS (Tomato Leaf Disease Detection on AWS)**. Nội dung ghi lại quá trình chuẩn bị dữ liệu, huấn luyện mô hình, xây dựng hạ tầng AWS, triển khai, giám sát, bảo mật truy cập, hoàn thiện báo cáo và tổng kết chương trình.
 
 ### Tổng quan nhật ký các tuần:
 - **Tuần 1:** [Tuần 1 - Chuẩn bị dữ liệu](1.1-week1/)
@@ -22,3 +22,5 @@ Phần này gồm 11 tuần nhật ký công việc trong báo cáo thực tập
 - **Tuần 9:** [Tuần 9 - Quản lý nhật ký với Amazon CloudWatch Logs](1.9-week9/)
 - **Tuần 10:** [Tuần 10 - Thu thập metrics CloudWatch và cảnh báo RAM](1.10-week10/)
 - **Tuần 11:** [Tuần 11 - Bảo mật truy cập công khai cho ứng dụng EC2](1.11-week11/)
+- **Tuần 12:** [Tuần 12 - Hệ thống hóa thực hành AWS](1.12-week12/)
+- **Tuần 13:** [Tuần 13 - Rà soát và bàn giao](1.13-week13/)
