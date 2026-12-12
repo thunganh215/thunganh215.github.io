@@ -22,5 +22,5 @@ Phần này gồm 13 tuần nhật ký công việc của dự án thực tập 
 - **Tuần 9:** [Tuần 9 - Quản lý nhật ký với Amazon CloudWatch Logs](1.9-week9/)
 - **Tuần 10:** [Tuần 10 - Thu thập metrics CloudWatch và cảnh báo RAM](1.10-week10/)
 - **Tuần 11:** [Tuần 11 - Bảo mật truy cập công khai cho ứng dụng EC2](1.11-week11/)
-- **Tuần 12:** [Tuần 12 - Hệ thống hóa thực hành AWS](1.12-week12/)
-- **Tuần 13:** [Tuần 13 - Rà soát và bàn giao](1.13-week13/)
+- **Tuần 12:** [Tuần 12 - Kiểm chứng demo nhận diện bệnh lá](1.12-week12/)
+- **Tuần 13:** [Tuần 13 - Hoàn tất báo cáo và bàn giao dự án](1.13-week13/)

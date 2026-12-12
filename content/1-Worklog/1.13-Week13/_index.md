@@ -6,27 +6,27 @@ chapter: false
 pre: " <b> 1.13. </b> "
 ---
 
-# Week 13 Worklog - Final Review and Handover
+# Week 13 Worklog - Project Report Release and Handover
 
 **Project:** Tomato leaf disease detection on AWS  
 **Period:** December 7–14, 2026
 
 ### Week Objectives:
-- Bring the internship report, technical documentation, and presentation materials to completion.
-- Check the published report website for navigation, formatting, and correctly rendered diagrams and images.
-- Review the main technical and professional lessons from the thirteen-week program.
+- Complete the Plant Disease Detection report as a clear record of the implemented demo rather than a broader production design.
+- Check that the published pages, diagrams, event photos, and newly added worklogs render and navigate correctly.
+- Prepare a concise handover of the model workflow, deployment boundaries, and remaining validation work.
 
-### Tasks completed this week:
+### Tasks this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | Review the weekly records, blog summaries, event pages, and workshop chapters. Correct menu order, image references, and formatting in the Hugo report. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | Check the Git history, GitHub Actions build results, and the report as rendered on GitHub Pages. Refine the presentation and summarize the internship's main takeaways. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
-| 4 | Practice the final presentation, revisit the architecture and lab outcomes, and compare the English and Vietnamese report sections for consistency. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 5 | Inspect the complete report and its supporting files, then apply final edits based on mentor and peer comments. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 6 | Submit the completed internship materials, close out the program, and identify next steps for AWS certification study and future cloud and AI projects. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 2 | Review the project pages and fix navigation or media references, including the Week 12 and 13 entries and the three event images. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 3 | Compare the report's deployment claims with the repository workflow and run guide; keep the description specific to manual image release and the current EC2 demo. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| 4 | Review the English and Vietnamese project summary, workshop steps, and cost sections for matching model, runtime, region, and budget details. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 5 | Prepare the presentation around the path from leaf-image upload to prediction and Grad-CAM++ explanation; include the external-data accuracy limitation. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 6 | Package the report and project evidence for handover, then record follow-up work: broader labeled-data evaluation, repeatable latency testing, and production security review. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Achievements:
-- Completed and published the internship report with its weekly records, technical blog posts, event reflections, and AWS workshop documentation.
-- Strengthened practical familiarity with the AWS Console and CLI, Infrastructure as Code, CI/CD, serverless services, containers, and cloud monitoring.
-- Developed a clearer end-to-end view of designing, deploying, observing, and troubleshooting AWS architectures.
-- Finished the 13-week First Cloud AI Journey program with a foundation for further AWS study and applied cloud and AI work.
+- Added the final two project-specific worklogs and aligned the report navigation with the complete thirteen-week record.
+- Reviewed the report against the actual demo: one EC2 host, separate Next.js and FastAPI containers, private model artifacts, and manual deployment.
+- Prepared a project handover that distinguishes measured sample results from unverified field accuracy and production readiness.
+- Set concrete next steps for external-data evaluation, latency measurement, and security and availability improvements.

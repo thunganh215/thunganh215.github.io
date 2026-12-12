@@ -22,5 +22,5 @@ This section contains thirteen weekly worklogs for the **Tomato Leaf Disease Det
 - **Week 9:** [Week 9 - Amazon CloudWatch Logs](1.9-week9/)
 - **Week 10:** [Week 10 - CloudWatch Metrics and RAM Alerting](1.10-week10/)
 - **Week 11:** [Week 11 - Secure Public Access to the EC2 Workload](1.11-week11/)
-- **Week 12:** [Week 12 - Consolidating AWS Practice](1.12-week12/)
-- **Week 13:** [Week 13 - Final Review and Handover](1.13-week13/)
+- **Week 12:** [Week 12 - Verifying the Plant Disease Demo](1.12-week12/)
+- **Week 13:** [Week 13 - Project Report Release and Handover](1.13-week13/)

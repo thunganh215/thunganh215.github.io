@@ -6,27 +6,27 @@ chapter: false
 pre: " <b> 1.13. </b> "
 ---
 
-# Nhật ký công việc tuần 13 - Rà soát và bàn giao
+# Nhật ký công việc tuần 13 - Hoàn tất báo cáo và bàn giao dự án
 
 **Dự án:** Nhận diện bệnh lá cà chua trên AWS  
 **Thời gian:** 07–14/12/2026
 
 ### Mục tiêu tuần:
-- Hoàn thiện báo cáo thực tập, tài liệu kỹ thuật và nội dung thuyết trình tổng kết.
-- Kiểm tra menu, định dạng, sơ đồ và ảnh trên website báo cáo đã xuất bản.
-- Nhìn lại các kiến thức chuyên môn và kỹ năng tích lũy trong kỳ thực tập mười ba tuần.
+- Hoàn thiện báo cáo Plant Disease Detection như bản ghi đúng phạm vi demo đã triển khai, không mở rộng thành thiết kế production chưa thực hiện.
+- Kiểm tra điều hướng và cách hiển thị trang, sơ đồ, ảnh sự kiện cùng hai worklog mới.
+- Chuẩn bị nội dung bàn giao về workflow model, giới hạn deployment và các bước đánh giá còn thiếu.
 
-### Công việc đã thực hiện:
+### Công việc trong tuần:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 2 | Rà soát nhật ký theo tuần, tóm tắt blog, trang sự kiện và các chương workshop. Chỉnh thứ tự menu, tham chiếu hình ảnh và định dạng trong báo cáo Hugo. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | Kiểm tra lịch sử Git, kết quả build GitHub Actions và giao diện báo cáo trên GitHub Pages. Hoàn thiện slide và tổng hợp các điểm học được trong kỳ thực tập. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
-| 4 | Diễn tập phần trình bày cuối kỳ, xem lại kết quả kiến trúc và bài lab, đồng thời đối chiếu hai bản tiếng Anh và tiếng Việt. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 5 | Kiểm tra toàn bộ báo cáo cùng các tài liệu đính kèm, sau đó áp dụng góp ý cuối từ mentor và các bạn cùng nhóm. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 6 | Nộp tài liệu thực tập đã hoàn thiện, tổng kết chương trình và xác định hướng học chứng chỉ AWS cũng như các dự án cloud và AI tiếp theo. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 2 | Rà soát các trang dự án và sửa điều hướng hoặc đường dẫn media, gồm mục Worklog tuần 12–13 và ba ảnh sự kiện. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 3 | Đối chiếu mô tả deployment trong báo cáo với workflow và run guide của repository; giữ nội dung đúng với quy trình phát hành image thủ công và demo EC2 hiện tại. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| 4 | So sánh bản tiếng Anh và tiếng Việt ở phần tổng quan, workshop và chi phí để thống nhất model, runtime, region và ngân sách. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 5 | Chuẩn bị bài trình bày theo luồng từ tải ảnh lá đến dự đoán và giải thích Grad-CAM++; nêu rõ giới hạn của kết quả trên dữ liệu bên ngoài. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 6 | Đóng gói báo cáo và bằng chứng dự án để bàn giao, đồng thời ghi lại các việc tiếp theo: đánh giá trên dữ liệu gán nhãn rộng hơn, đo latency lặp lại và rà soát bảo mật production. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Kết quả đạt được:
-- Hoàn thành và xuất bản báo cáo thực tập với nhật ký tuần, bài blog kỹ thuật, nội dung sự kiện và tài liệu workshop AWS.
-- Nâng cao kinh nghiệm thực hành AWS Console và CLI, Infrastructure as Code, CI/CD, dịch vụ serverless, container và giám sát cloud.
-- Hiểu rõ hơn quy trình tổng thể để thiết kế, triển khai, theo dõi và xử lý sự cố cho kiến trúc AWS.
-- Hoàn tất chương trình First Cloud AI Journey kéo dài 13 tuần, có nền tảng để tiếp tục học AWS và tham gia các dự án cloud, AI thực tế.
+- Bổ sung hai worklog gắn với dự án và cập nhật điều hướng để báo cáo có đủ nhật ký của mười ba tuần.
+- Rà soát lại phạm vi demo được mô tả: một EC2, hai container Next.js và FastAPI, model artifact lưu riêng và triển khai thủ công.
+- Chuẩn bị nội dung bàn giao, phân biệt kết quả đo trên mẫu thử với độ chính xác thực địa và mức sẵn sàng production chưa được xác minh.
+- Xác định các bước tiếp theo cụ thể về đánh giá dữ liệu độc lập, đo latency, bảo mật và khả năng sẵn sàng.

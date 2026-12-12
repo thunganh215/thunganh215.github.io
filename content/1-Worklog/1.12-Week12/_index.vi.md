@@ -6,27 +6,27 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-# Nhật ký công việc tuần 12 - Hệ thống hóa thực hành AWS
+# Nhật ký công việc tuần 12 - Kiểm chứng demo nhận diện bệnh lá
 
 **Dự án:** Nhận diện bệnh lá cà chua trên AWS  
 **Thời gian:** 30/11–04/12/2026
 
 ### Mục tiêu tuần:
-- Ôn lại các kiến thức và bài lab AWS trọng tâm từ mười một tuần đầu.
-- Thực hành kết nối các dịch vụ tính toán, mạng, lưu trữ, phân quyền và giám sát trong môi trường lab.
-- Sắp xếp ghi chú và bằng chứng của dự án để chuẩn bị hoàn thiện báo cáo thực tập.
+- Xác nhận demo phân loại lá cà chua đang dùng đúng model artifact và phiên bản container đã ghi nhận.
+- Rà soát luồng từ trình duyệt tới API và các ghi chú cần thiết để tái hiện deployment trên một máy EC2.
+- Đồng bộ bằng chứng dự án, bảng chi phí và hướng dẫn workshop trước khi đánh giá cuối.
 
 ### Công việc đã thực hiện:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 2 | Xem lại ghi chú các chủ đề AWS trước đây, ôn các bài thực hành đã làm và phác thảo những phần báo cáo cần tổng hợp thêm. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | Ôn tập EC2, VPC, S3, RDS, IAM và CloudFormation; dựa trên tài liệu lab để thực hành kết hợp nhiều dịch vụ vào cùng một cấu hình. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 4 | Kiểm tra kết nối giữa các dịch vụ trong lab, quyền truy cập và thiết lập giám sát. Ghi lại lỗi cấu hình cùng cách xử lý. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
-| 5 | Cập nhật nhật ký tuần, ghi chú workshop và tóm tắt blog; tập hợp ảnh chụp, sơ đồ kiến trúc và kết quả lab vào một nơi. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 6 | Rà soát tiến độ báo cáo, chuẩn bị bản nháp slide và liệt kê các việc cần hoàn tất trong tuần cuối. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 2 | Đối chiếu bản phát hành trên EC2 với digest của image API, frontend và mã băm checkpoint cùng class map để xác nhận chúng thuộc cùng một phiên bản. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 3 | Rà soát các bước kiểm tra `/health` và `/predict` với model thật, sau đó xem lại luồng tải ảnh và tạo giải thích Grad-CAM++ trên giao diện web. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 4 | Xem log container, metrics bộ nhớ và đĩa, CORS origin cùng hướng dẫn khởi động lại EC2; ghi rõ phạm vi của demo HTTP hiện tại. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| 5 | Chỉnh phần kiến trúc và triển khai cho khớp cấu hình một host, hai container; sắp xếp ảnh thể hiện giao diện đang chạy và phản hồi suy luận. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 6 | So khớp chi phí giữa overview và proposal, rồi chuẩn bị kịch bản demo ngắn về giới hạn model, phát hành thủ công và khôi phục. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Kết quả đạt được:
-- Hệ thống hóa lại các dịch vụ AWS đã tìm hiểu trong chương trình, gồm EC2, VPC, S3, RDS, IAM, ELB, Auto Scaling, CloudFormation, CodePipeline, CloudWatch, CloudTrail, Lambda, API Gateway, ECR và ECS.
-- Thực hành ghép nối và kiểm tra một môi trường lab nhiều dịch vụ, qua đó hiểu rõ hơn mối liên hệ giữa tính toán, mạng, lưu trữ, bảo mật và giám sát.
-- Sắp xếp ghi chú bài lab, nội dung blog kỹ thuật và tài liệu workshop thành cấu trúc thuận tiện cho báo cáo.
-- Củng cố cách xử lý sự cố bằng việc kiểm tra tích hợp giữa các dịch vụ và ghi lại những điều chỉnh cấu hình.
+- Hệ thống hóa thông tin phát hành của demo EC2 qua digest container, checkpoint MobileNetV3 và class map.
+- Làm rõ trong tài liệu mối liên hệ giữa thao tác gửi ảnh trên giao diện với các endpoint dự đoán và giải thích của backend.
+- Ghi rõ vai trò của CloudWatch Logs và metrics máy chủ, đồng thời nêu giới hạn của deployment HTTP một host.
+- Cập nhật bằng chứng và mô tả chi phí để proposal, overview và workshop thống nhất cùng một phạm vi dự án.
